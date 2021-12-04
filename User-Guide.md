@@ -1,7 +1,7 @@
 # How to Run it?
 
 1. You will need to install Java on the host;
-2. Run `build.sh` under the root directory of the repository;
+2. Run `mvn clean package -Dmaven.test.skip=true` under the root directory of the repository;
 3. To run the benchmark against TickTock,
 
 > *    cd opentsdb/target/opentsdb-0.0.1
